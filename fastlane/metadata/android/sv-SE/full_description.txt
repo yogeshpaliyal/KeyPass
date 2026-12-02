@@ -1,0 +1,11 @@
+Observera: Skapa en säkerhetskopia innan du uppdaterar till den nya appen.
+
+Den moderna lösenordshanteraren lagrar inte dina inloggningsuppgifter på servrar så dina lösenord är i dina händer, ingen anledning att oroa dig.
+
+1. Helt offline
+2. Utan reklam
+3. Öppen källkod (du kan se källkoden)
+4. Säkerhetskopiera & återställ dina inloggningsuppgifter
+5. Tidsbaserad Otp (TOTP)
+
+https://github.com/yogeshpaliyal/KeyPass
